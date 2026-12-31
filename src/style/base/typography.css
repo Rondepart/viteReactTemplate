@@ -1,11 +1,4 @@
-/* System Fonts with system-ui */
-@font-face {
-    font-family: "Roboto";
-    src: url("../../assets/font/Roboto-Regular.woff2") format("woff2");
-    font-weight: 400 800;
-    font-display: swap;
-}
-
+/* Roboto with system fonts fallback */
 body {
   font-family: "Roboto", var(--font-system);
   font-size: var(--fs-sm);

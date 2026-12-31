@@ -1,3 +1,6 @@
+/* variables */
+@import "./style/variables/fonts.css";
+
 /* base */
 @import "./style/base/reset.css";
 @import "./style/base/typography.css";
